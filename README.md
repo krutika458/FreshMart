@@ -1,16 +1,30 @@
-# React + Vite
+# FreshMart 🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Grocery Store website built using React JS.
 
-Currently, two official plugins are available:
+## Features
+- Home Page
+- Products Page
+- Categories Page
+- Contact Page
+- React Router Navigation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React JS
+- React Router DOM
 
-## React Compiler
+## Screenshots
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Home Page
+<img width="1321" height="914" alt="Screenshot 2026-06-11 005020" src="https://github.com/user-attachments/assets/5db05a99-a1ac-426d-858d-12678fa5cf26" />
 
-## Expanding the ESLint configuration
+### Products Page
+<img width="1255" height="809" alt="Screenshot 2026-06-11 005513" src="https://github.com/user-attachments/assets/852cbdc2-5784-4355-9e56-5ffbf7bbf97b" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Categories Page
+<img width="1596" height="815" alt="Screenshot 2026-06-11 005559" src="https://github.com/user-attachments/assets/7b64f89e-4bb2-4d0d-bdae-95bed7c1d9c2" />
+
+### Contact Page
+<img width="1635" height="714" alt="Screenshot 2026-06-11 005628" src="https://github.com/user-attachments/assets/cbb64bdc-38c9-4dd0-a9fd-a2a13aecffd0" />
+
+

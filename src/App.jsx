@@ -1,9 +1,9 @@
 import { Routes, Route } from "react-router-dom";
 
-import Home from "./pages/Home";
-import Products from "./pages/Products";
-import CategoriesPage from "./pages/CategoriesPage";
-import Contact from "./pages/Contact";
+import Home from "./Pages/Home";
+import Products from "./Pages/Products";
+import CategoriesPage from "./Pages/CategoriesPage";
+import Contact from "./Pages/Contact";
 
 function App() {
   return (
